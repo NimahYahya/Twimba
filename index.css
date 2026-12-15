@@ -32,7 +32,7 @@ i{
 /* layout */
 
 main, header{
-    width: 290px;
+    width: 300px;
     margin: 0 auto;
 }
 
@@ -178,6 +178,8 @@ button{
     font: inherit;
     cursor: pointer;
 }
+
+
 
 @media (max-width: 600px) {
     body {
