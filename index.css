@@ -179,3 +179,37 @@ button{
     cursor: pointer;
 }
 
+@media (max-width: 600px) {
+    body {
+        margin: 0;
+    }
+
+    header,
+    main {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: none;
+        margin-inline: 0;
+        padding-inline: 12px;
+    }
+
+    #feed {
+        width: 100%;
+    }
+
+    .tweet-inner > div,
+    .reply-body {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .reply-input {
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .tweet-text {
+        overflow-wrap: anywhere;
+    }
+}
+
