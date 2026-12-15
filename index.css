@@ -213,5 +213,9 @@ button{
     .tweet-text {
         overflow-wrap: anywhere;
     }
+    .tweet-details {
+    
+    width: 200px;
+    }
 }
 
